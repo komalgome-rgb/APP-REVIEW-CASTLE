@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reviews World</title>
+<style>
+body{font-family:Arial;background:#f2f4f7;padding:20px}
+.box{max-width:400px;margin:auto;background:#fff;padding:20px;border-radius:10px}
+select,button,textarea{width:100%;margin-top:10px;padding:10px}
+button{background:#4285f4;color:#fff;border:none}
+textarea{height:120px}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>REVIEWS WORLD</h2>
+
+<select id="app">
+<option>KUMI Meet</option>
+<option>Sample App</option>
+</select>
+
+<button onclick="gen()">Generate</button>
+
+<textarea id="out" placeholder="Generated comment yahan aayega"></textarea>
+</div>
+
+<script>
+function gen(){
+let a=document.getElementById("app").value;
+let c=[
+`Good experience using ${a}`,
+`${a} is smooth and easy to use`,
+`Nice app with clean interface`
+];
+document.getElementById("out").value=c[Math.floor(Math.random()*c.length)];
+}
+</script>
+
+</body>
+</html>
